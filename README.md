@@ -4,7 +4,10 @@
 
 ## 在线访问
 
-GitHub Pages 链接将在首次部署完成后写入此处。
+- 页面：https://373316561-hub.github.io/research-gap-workbench/
+- 仓库：https://github.com/373316561-hub/research-gap-workbench
+
+GitHub Pages 为静态镜像，功能与本地 `index.html` 一致；项目数据仍只保存在访问者自己的浏览器 `localStorage`。
 
 ## 本地使用
 
